@@ -22,4 +22,17 @@ dependencies {
 
 ```
 
+## Step 3: Add DocMod as dependency on your mod TOML file
+If DocMod isn't present, forge will show an error message saying that DocMod is needed with version <...>.
+Replace `<modid>` with your mod id.
+Replace `<version>` with the version of the mod you'll use.
+
+```gradle
+[[dependencies.<modid>]]
+    modId="docmod"
+    mandatory=true
+    versionRange="[<version>,)"
+    ordering="NONE"
+    side="BOTH"
+```
 That's it!
