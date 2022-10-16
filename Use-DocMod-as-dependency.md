@@ -27,7 +27,7 @@ If DocMod isn't present, forge will show an error message saying that DocMod is 
 Replace `<modid>` with your mod id.
 Replace `<version>` with the version of the mod you'll use.
 
-```gradle
+```toml
 [[dependencies.<modid>]]
     modId="docmod"
     mandatory=true
