@@ -12,7 +12,7 @@ repositories {
 }
 ```
 ## Step 2 : Select DocMod to use as an API
-Replace `<mc-version>` by the version of minecraft : `1.19.2`
+Replace `<mc-version>` by the version of minecraft : `docmod-1.19.2`
 And replace also `<docmod-version>` by the version of the mod that you want to use.
 For instance : `5.0`
 If you want to see every versions of the mod: [go here.](https://api.docteam.tk/com/ninedocteur/docmod/)
