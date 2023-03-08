@@ -9,8 +9,9 @@ If you have a single version of it, use the constructor with a Properties;
 # Step 2 - Setup sound, and interaction
 In your constructor, add and choose what you want:
 ```java
-this.setupSonic(SoundEvent yourSonicSound, boolean canSmeltOre, boolean canOpenCloseDoor, boolean canIngnitTnt, boolean canLightUpRedstoneLamp, boolean canRepairAnvil);
+this.setupSonic(SoundEvent yourSonicSound, boolean canShears, boolean canInteractWithBlock, boolean canSmeltOre, boolean canOpenCloseDoor, boolean canIngnitTnt, boolean canInteractWithRedstone, boolean canRepairAnvil);
 ```
+You can see more information down for the interaction
 
 If you want the default sound of the sonic you can use
 ```java
@@ -31,3 +32,14 @@ super(properties, itemToReplaceWith);
 ```
 
 Note that i've had the possibility to replace it with a block
+
+***
+Interactions
+
+| Shears                      | Block       | Ore Smelting            | Door Interaction | TNT Ignit | Redstone Interaction   | Anvil Interaction |
+|-----------------------------|-------------|-------------------------|------------------|-----------|------------------------|-------------------|
+| Sheep                       | Break glass | Iron                    | All doors        | Ignit TNT | Redstone Lamp (on/off) | Repair Anvils     |
+| Everything related to shear |             | (WIP, More coming soon) |                  |           |                        |                   |
+|                             |             |                         |                  |           |                        |                   |
+
+***
