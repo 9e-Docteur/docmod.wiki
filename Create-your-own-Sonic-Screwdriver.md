@@ -11,7 +11,7 @@ In your constructor, add and choose what you want:
 ```java
 this.setupSonic(SoundEvent yourSonicSound, boolean canShears, boolean canInteractWithBlock, boolean canSmeltOre, boolean canOpenCloseDoor, boolean canIngnitTnt, boolean canInteractWithRedstone, boolean canRepairAnvil);
 ```
-You can see more information down for the interaction
+You can see more information down for the interactions
 
 If you want the default sound of the sonic you can use
 ```java
