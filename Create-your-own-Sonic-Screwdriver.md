@@ -6,7 +6,7 @@ Chose the constructor:
 If want to have a off version of your sonic, use the constructor with Properties and ItemLike; (Watch step 4 to see how to change the version)
 If you have a single version of it, use the constructor with a Properties;
 
-## Step 2 - Setup sound, and interaction
+# Step 2 - Setup sound, and interaction
 In your constructor, add and choose what you want:
 ```java
 this.setupSonic(SoundEvent yourSonicSound, boolean canSmeltOre, boolean canOpenCloseDoor, boolean canIngnitTnt, boolean canLightUpRedstoneLamp, boolean canRepairAnvil);
