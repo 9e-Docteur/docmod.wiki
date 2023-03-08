@@ -22,7 +22,7 @@ If you want add a tooltips for instance who have created it, you can use :
 this.addCredits(Component component);
 ```
 
-# Step 4 (Optional) - Use 2 versions of your sonic
+# Step 4 (Optional) - Use 2 versions of your sonic (BUGGY FOR NOW, WIP)
 If you have a off version of it, add :
 ```java
 this.setItemToReplaceWith(ItemLike itemThatYouWantToReplaceWith);
